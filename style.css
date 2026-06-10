@@ -1,0 +1,308 @@
+:root {
+    --bg-color: #F5F5F5;
+    --card-bg: #FFFFFF;
+    --border-color: #d6d6d6;
+    --text-main: #0B1F3A;
+    --text-muted: #6b7280;
+    --accent: #D4AF37;
+    --accent-hover: #b8922f;
+    --error: #dc2626;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--text-main);
+    color: var(--bg-color);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    margin-top: 60px;
+}
+
+.container.wide {
+    max-width: 1200px;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* LOGIN */
+
+.auth-box {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 40px;
+    border-radius: 16px;
+}
+
+.auth-logo {
+    text-align: center;
+}
+
+.auth-logo h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: var(--accent);
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin-bottom: 25px;
+}
+
+.trophy {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    font-size: .85rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+input,
+select {
+    background-color: #FFFFFF;
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--accent);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: .2s;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+}
+
+.btn-secondary:hover {
+    border-color: var(--accent);
+}
+
+.btn-google {
+    background: #FFFFFF;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.divider {
+    color: var(--text-muted);
+    margin: 15px 0;
+    text-align: center;
+}
+
+.auth-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* HEADER */
+
+.main-header {
+    background-color: var(--text-main);
+    color: #FFFFFF;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-brand h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+}
+
+.trophy-sm {
+    color: var(--accent);
+    font-size: 1.5rem;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-logout {
+    background: transparent;
+    color: #FFFFFF;
+    border: 1px solid var(--accent);
+    width: auto;
+    padding: 6px 12px;
+}
+
+.btn-logout:hover {
+    background-color: var(--accent);
+    color: #FFFFFF;
+}
+
+/* DASHBOARD */
+
+.dashboard-layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+}
+
+.admin-sidebar {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+.admin-sidebar h3,
+.menu-view h3 {
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+    color: var(--text-main);
+}
+
+/* GRID DO ÁLBUM */
+
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+/* CARD DO JOGADOR */
+
+.player-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(11, 31, 58, 0.08);
+}
+
+.player-img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    background-color: #F5F5F5;
+}
+
+.player-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.player-info h4 {
+    font-size: 1.15rem;
+    margin-bottom: 5px;
+    color: var(--text-main);
+}
+
+.player-country {
+    color: var(--text-muted);
+    font-size: .9rem;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.player-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.player-number {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.player-position {
+    background: #F5F5F5;
+    color: var(--text-main);
+    border: 1px solid var(--accent);
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: .75rem;
+    font-weight: bold;
+}
+
+.loading-text {
+    color: var(--text-muted);
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 850px) {
+    .dashboard-layout {
+        grid-template-columns: 1fr;
+    }
+}
