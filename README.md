@@ -59,7 +59,7 @@ O projeto utiliza uma paleta inspirada em coleções esportivas premium:
 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/world-stars-album.git
+git clone https://github.com/MIRELLA-02/WorldStarsAlbum.git
 ```
 
 2. Configure um projeto Firebase
